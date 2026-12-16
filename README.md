@@ -59,6 +59,4 @@ function nphCsmRecord(csm: Ptr<NophCsm>, cmd: GpuCommandBuffer, instancePass: Pt
 end
 ```
 
-<img width="128" height="128" alt="luna" src="https://github.com/user-attachments/assets/0a46cf5c-1e73-47a3-975f-a3e7df2e82c3" />
-
-...
+<img width="128" height="128" alt="luna" src="https://github.com/user-attachments/assets/40373457-4994-4c28-8ae5-2560d70939e7" />
