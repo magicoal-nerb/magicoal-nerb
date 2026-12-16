@@ -3,14 +3,13 @@ computational geometrer, computer graphics, simulations, programming languages, 
 
 i usually post snippets of what i program on here, and [gists of stuff](https://gist.github.com/magicoal-nerb) i'm prototyping... check it out!   
 
-currently working on: impulse2 (a pure C, vectorized TGS-soft solver based off of [impulse](https://github.com/magicoal-nerb/impulse)), and luna (two pass optimizing compiled  language using a luau-like syntax)
+currently working on: impulse2 (a pure C, vectorized TGS-soft solver based off of [impulse](https://github.com/magicoal-nerb/impulse)), and luna (two pass optimizing compiled language using a luau-like syntax)
 
 *[ggpu (custom vulkan 1.4 wrapper based off of no graphics api)](https://github.com/magicoal-nerb/ggpu/tree/main)*   
 *also, thank you [@Nobonet](https://github.com/nobonet) for the yi model !!*   
 <img width="650" height="400" alt="image" src="https://github.com/user-attachments/assets/3b283f7e-2386-4e04-b6d5-35be2e678d0b" />
-<img width="300" height="200" alt="image" src="https://github.com/user-atta
 
-*impulse2 + luna :3*
+*ggpu + impulse2 + luna :3*
 
 https://github.com/user-attachments/assets/d5fc0cb6-78dc-43da-a7cf-9e1f1b1180a0
 
