@@ -5,7 +5,8 @@ i usually post snippets of what i program on here, and [gists of stuff](https://
 
 *[ggpu (custom vulkan 1.4 wrapper based off of no graphics api)](https://github.com/magicoal-nerb/ggpu/tree/main)*   
 *also, thank you [@Nobonet](https://github.com/nobonet) for the yi model !!*   
-<img width="650" height="400" alt="image" src="https://github.com/user-attachments/assets/3b283f7e-2386-4e04-b6d5-35be2e678d0b" />
+<img width="325" height="200" alt="image" src="https://github.com/user-attachments/assets/3b283f7e-2386-4e04-b6d5-35be2e678d0b" />
+<img width="325" height="200" alt="image" src="https://github.com/user-attachments/assets/d49cac89-2dc6-4f46-a9c1-bee2eeb2250d" />
 
 *impulse2 is a pure C, vectorized + multithreaded TGS-soft solver based off of [impulse](https://github.com/magicoal-nerb/impulse)*   
 
